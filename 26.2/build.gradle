@@ -25,3 +25,7 @@ sourceSets {
 		}
 	}
 }
+
+tasks.named("jar") {
+	exclude "com/terraformersmc/modmenu/api/**"
+}

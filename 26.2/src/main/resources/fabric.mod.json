@@ -2,8 +2,8 @@
 	"schemaVersion": 1,
 	"id": "beegui",
 	"version": "${version}",
-	"name": "Bee GUI",
-	"description": "A bee management GUI that lets you inspect the internal state of bee hives and nests.",
+	"name": "Bee GUI Hover",
+	"description": "Shows Bee GUI information as a configurable HUD overlay while looking at a hive or nest.",
 	"authors": [
 		"Armaninyow"
 	],
@@ -21,10 +21,17 @@
 		],
 		"client": [
 			"com.armaninyow.beegui.client.BeeGUIClient"
+		],
+		"modmenu": [
+			"com.armaninyow.beegui.client.BeeGuiModMenu"
 		]
 	},
 	"mixins": [
-		"beegui.mixins.json"
+		"beegui.mixins.json",
+		{
+			"config": "beegui.client.mixins.json",
+			"environment": "client"
+		}
 	],
 	"depends": {
 		"fabricloader": ">=0.18.6",

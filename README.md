@@ -2,6 +2,17 @@
 
 # Bee GUI
 
+## Hover-overlay fork (Minecraft 26.2)
+
+This branch replaces the full-screen client UI with a Jade-style HUD overlay:
+
+- Look at a placed beehive or bee nest to inspect it without clicking.
+- Hover a beehive or bee-nest item in a container screen to inspect bees and honey stored in the item.
+- Open Bee GUI Hover in Mod Menu and click its configuration button to drag the preview anywhere on screen.
+- The position is stored client-side in `config/beegui-hover.json`.
+
+The existing Bee GUI server protocol is unchanged. On a multiplayer server that already runs upstream Bee GUI 4.1.0, only the client jar needs to be replaced with this fork.
+
 ![Mod Icon](common/src/main/resources/assets/beegui/icon.png)
 
 ## Installation
